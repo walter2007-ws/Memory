@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memoria · Azulejos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Memoria</h1>
+      <div class="stats" aria-live="polite">
+        <div class="stat"><span class="stat-label">Movimientos</span><span class="stat-value" id="moves">0</span></div>
+        <div class="stat"><span class="stat-label">Tiempo</span><span class="stat-value" id="time">0:00</span></div>
+        <div class="stat"><span class="stat-label">Mejor</span><span class="stat-value" id="best">–</span></div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <label class="select">
+        <span>Dificultad</span>
+        <select id="level">
+          <option value="easy">Fácil (4×3)</option>
+          <option value="medium" selected>Medio (4×4)</option>
+          <option value="hard">Difícil (6×6)</option>
+        </select>
+      </label>
+      <button type="button" id="restart" class="btn">Nueva partida</button>
+    </div>
+
+    <section id="board" class="board" aria-label="Tablero de cartas"></section>
+  </main>
+
+  <dialog id="win" class="win">
+    <h2>¡Lo lograste!</h2>
+    <p id="win-text"></p>
+    <button type="button" id="play-again" class="btn">Jugar otra vez</button>
+  </dialog>
+
+  <script src="game.js"></script>
+</body>
+</html>
